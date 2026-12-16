@@ -1,0 +1,64 @@
+.guestbook-intro {
+  margin-bottom: 2rem;
+}
+
+.blog-comments {
+  margin: 2.5rem 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid #eee;
+  --waline-theme-color: #fe9600;
+  --waline-active-color: #e68700;
+  --waline-font-size: 16px;
+  --waline-color: #555;
+  --waline-bg-color: #fff;
+  --waline-bg-color-light: #fafafa;
+  --waline-border-color: #e6e6e6;
+}
+
+.blog-comments h2 {
+  margin: 0 0 .75rem;
+  font-size: 1.4rem;
+}
+
+.blog-comments-note,
+.blog-comments-status,
+.blog-comments-management {
+  font-size: .9rem;
+  line-height: 1.8;
+  color: #777;
+}
+
+.blog-comments-retry {
+  padding: .55rem 1rem;
+  margin-bottom: 1rem;
+  color: #a85b00;
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.blog-comments-retry:focus-visible,
+.blog-comments a:focus-visible {
+  outline: 2px solid #fe9600;
+  outline-offset: 3px;
+}
+
+.blog-comments-management {
+  text-align: right;
+}
+
+.blog-comments [hidden] {
+  display: none !important;
+}
+
+.blog-comments .wl-content p {
+  margin: .5em 0;
+}
+
+@media (max-width: 600px) {
+  .blog-comments {
+    margin-top: 1.75rem;
+    --waline-font-size: 15px;
+  }
+}

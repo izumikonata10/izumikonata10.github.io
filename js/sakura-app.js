@@ -1088,19 +1088,6 @@ var home = location.href,
         bot_ui_ini()
       }
     },
-    VA: function () {
-      if (!valine) {
-        var valine = new Valine()
-        valine.init({
-          el: '#vcomments',
-          appId: mashiro_option.v_appId,
-          appKey: mashiro_option.v_appKey,
-		  enableQQ: true,
-          path: window.location.pathname,
-          placeholder: '你是我一生只会遇见一次的惊喜 ...'
-        })
-      }
-    },
     MJ: function () {
       if (mashiro_option.mathjax == '1') {
         $.getScript('//cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/MathJax.js?config=TeX-MML-AM_CHTML', function () {
@@ -1536,7 +1523,6 @@ $(function () {
       Siren.AH()
       Siren.PE()
       Siren.CE()
-      Siren.VA()
       Siren.MJ()
       Siren.AB()
       Siren.TOC()

@@ -6,7 +6,7 @@
   <link href="https://izumikonata.com/atom.xml" rel="self"/>
   
   <link href="https://izumikonata.com/"/>
-  <updated>2026-12-12T08:37:36.611Z</updated>
+  <updated>2026-12-16T18:40:45.874Z</updated>
   <id>https://izumikonata.com/</id>
   
   <author>
@@ -15,6 +15,29 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>《蛊真人》：蛊虫、执念与一个不肯回头的人</title>
+    <link href="https://izumikonata.com/2026/12/17/gu-zhen-ren/"/>
+    <id>https://izumikonata.com/2026/12/17/gu-zhen-ren/</id>
+    <published>2026-12-16T16:00:00.000Z</published>
+    <updated>2026-12-16T18:40:45.874Z</updated>
+    
+    
+    <summary type="html">从蛊虫的养炼用、方源的执念和《人祖传》聊起，记录《蛊真人》最有辨识度的几个部分，尽量不剧透关键剧情。</summary>
+    
+    
+    
+    <category term="生活" scheme="https://izumikonata.com/categories/%E7%94%9F%E6%B4%BB/"/>
+    
+    
+    <category term="生活" scheme="https://izumikonata.com/tags/%E7%94%9F%E6%B4%BB/"/>
+    
+    <category term="悦读" scheme="https://izumikonata.com/tags/%E6%82%A6%E8%AF%BB/"/>
+    
+    <category term="小说" scheme="https://izumikonata.com/tags/%E5%B0%8F%E8%AF%B4/"/>
+    
+  </entry>
   
   <entry>
     <title>又快一个月了，继续折腾点东西</title>
@@ -111,7 +134,7 @@
     <link href="https://izumikonata.com/2021/10/12/myself/"/>
     <id>https://izumikonata.com/2021/10/12/myself/</id>
     <published>2021-10-12T07:00:00.000Z</published>
-    <updated>2026-09-22T15:47:01.602Z</updated>
+    <updated>2026-12-16T17:00:38.481Z</updated>
     
     
     <summary type="html">关于泉此方、这个昵称，以及我想在博客里记录的东西</summary>
@@ -134,7 +157,7 @@
     <link href="https://izumikonata.com/2021/09/29/2021.09.26/"/>
     <id>https://izumikonata.com/2021/09/29/2021.09.26/</id>
     <published>2021-09-29T14:16:01.000Z</published>
-    <updated>2026-09-25T09:10:46.302Z</updated>
+    <updated>2026-12-16T17:06:27.372Z</updated>
     
     
     <summary type="html">21.9.29日记</summary>
@@ -145,8 +168,6 @@
     
     
     <category term="web" scheme="https://izumikonata.com/tags/web/"/>
-    
-    <category term="悦读" scheme="https://izumikonata.com/tags/%E6%82%A6%E8%AF%BB/"/>
     
     <category term="生活" scheme="https://izumikonata.com/tags/%E7%94%9F%E6%B4%BB/"/>
     
@@ -180,7 +201,7 @@
     <link href="https://izumikonata.com/2018/12/12/Hexo-Theme-Sakura/"/>
     <id>https://izumikonata.com/2018/12/12/Hexo-Theme-Sakura/</id>
     <published>2018-12-12T14:16:01.000Z</published>
-    <updated>2026-09-25T09:10:46.927Z</updated>
+    <updated>2026-12-16T17:06:27.372Z</updated>
     
     
     <summary type="html">hexo-sakura主题使用教程</summary>
@@ -191,8 +212,6 @@
     
     
     <category term="web" scheme="https://izumikonata.com/tags/web/"/>
-    
-    <category term="悦读" scheme="https://izumikonata.com/tags/%E6%82%A6%E8%AF%BB/"/>
     
     <category term="技术" scheme="https://izumikonata.com/tags/%E6%8A%80%E6%9C%AF/"/>
     
